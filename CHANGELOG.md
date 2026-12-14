@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.1 — 2026-12-14
+
+### Modifications
+
+- Les archives viennent désormais de `https://skouerr.dev` (`SKOUERR_REMOTE_DOMAIN`) : download.skouerr.dev est fusionné dans le site Skouerr. La constante reste surchargeable dans `wp-config.php`.
+- Le serveur envoie l'en-tête `X-Skouerr-Sha256` : `make:theme` vérifie l'empreinte de l'archive sans `--sha256` et n'affiche plus l'avertissement.
+
 ## 2.1.0 — 2026-10-15
 
 Nouvelle commande `update:core` et corrections issues de la recette sur un projet Bedrock (Glen Moray).

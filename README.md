@@ -113,7 +113,7 @@ Voir [docs/AGENTS.md](docs/AGENTS.md) : format JSON, codes de sortie, workflow c
 
 | Réglage | Où | Défaut |
 |---------|----|--------|
-| `SKOUERR_REMOTE_DOMAIN` | constante, `wp-config.php` | `https://download.skouerr.dev` |
+| `SKOUERR_REMOTE_DOMAIN` | constante, `wp-config.php` | `https://skouerr.dev` |
 | `SKOUERR_REMOTE_THEME_URL` | constante | `<domaine>/wp-json/skouerr/v1/download/theme` |
 | `SKOUERR_ALLOWED_LIBRARIES` | constante (tableau ou liste séparée par des virgules) | aucune restriction |
 | `SKOUERR_LIBRARY_TOKENS` | constante : `array( 'https://lib.example.com' => 'jeton' )` | aucun |
