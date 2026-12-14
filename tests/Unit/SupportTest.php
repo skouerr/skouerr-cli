@@ -19,7 +19,7 @@ final class SupportTest extends TestCase {
 	 * @return iterable<array{string, bool}>
 	 */
 	public static function urls(): iterable {
-		yield array( 'https://download.skouerr.dev/x', true );
+		yield array( 'https://skouerr.dev/x', true );
 		yield array( 'http://localhost', true );
 		yield array( 'http://skouerr.test/', true );
 		yield array( 'http://127.0.0.1:8080', true );
